@@ -1,0 +1,8 @@
+{
+  "name": "test-windows-child-process",
+  "version": "0.0.0",
+  "dependencies": {
+    "@expo/eas-build-job": "^1.0.204",
+    "eas-cli": "^16.17.4"
+  }
+}
